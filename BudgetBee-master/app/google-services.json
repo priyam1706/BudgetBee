@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824795178895",
+    "project_id": "budgetbee-cda0d",
+    "storage_bucket": "budgetbee-cda0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824795178895:android:e50ffcfe1a55fd06ac4dfa",
+        "android_client_info": {
+          "package_name": "com.budgetbee.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFHCf8WelBEq54ZMMTSceOOpFajr_ZHRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

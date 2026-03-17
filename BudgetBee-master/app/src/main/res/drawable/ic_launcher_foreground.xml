@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left wing -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"
+        android:pathData="M54,44 C54,44 38,36 30,42 C24,47 28,56 36,54 C42,52 50,48 54,44 Z"/>
+    <!-- Right wing -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.85"
+        android:pathData="M54,44 C54,44 70,36 78,42 C84,47 80,56 72,54 C66,52 58,48 54,44 Z"/>
+
+    <!-- Body dark base -->
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M54,44 C46,44 41,51 41,62 C41,73 46,80 54,80 C62,80 67,73 67,62 C67,51 62,44 54,44 Z"/>
+
+    <!-- Yellow stripe 1 -->
+    <path android:fillColor="#F5A623"
+        android:pathData="M41.5,56 C41.5,56 42,62 54,62 C66,62 66.5,56 66.5,56 Z"/>
+    <!-- Yellow stripe 2 -->
+    <path android:fillColor="#F5A623"
+        android:pathData="M42.5,68 C42.5,68 43,74 54,74 C65,74 65.5,68 65.5,68 Z"/>
+
+    <!-- Head -->
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M45,44 C45,38.5 49,35 54,35 C59,35 63,38.5 63,44 C63,49.5 59,53 54,53 C49,53 45,49.5 45,44 Z"/>
+
+    <!-- Left eye -->
+    <path android:fillColor="#F5A623"
+        android:pathData="M48,42 C48,40.3 49.3,39 51,39 C52.7,39 54,40.3 54,42 C54,43.7 52.7,45 51,45 C49.3,45 48,43.7 48,42 Z"/>
+    <!-- Right eye -->
+    <path android:fillColor="#F5A623"
+        android:pathData="M54,42 C54,40.3 55.3,39 57,39 C58.7,39 60,40.3 60,42 C60,43.7 58.7,45 57,45 C55.3,45 54,43.7 54,42 Z"/>
+
+    <!-- Stinger -->
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M51,79 L54,87 L57,79 Z"/>
+
+    <!-- Left antenna -->
+    <path android:fillColor="#00000000" android:strokeColor="#1A1A1A" android:strokeWidth="2"
+        android:pathData="M49,37 C46,32 42,29 40,27"/>
+    <!-- Right antenna -->
+    <path android:fillColor="#00000000" android:strokeColor="#1A1A1A" android:strokeWidth="2"
+        android:pathData="M59,37 C62,32 66,29 68,27"/>
+
+    <!-- Left antenna tip -->
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M37,27 C37,24.8 38.8,23 41,23 C43.2,23 45,24.8 45,27 C45,29.2 43.2,31 41,31 C38.8,31 37,29.2 37,27 Z"/>
+    <!-- Right antenna tip -->
+    <path android:fillColor="#1A1A1A"
+        android:pathData="M65,27 C65,24.8 66.8,23 69,23 C71.2,23 73,24.8 73,27 C73,29.2 71.2,31 69,31 C66.8,31 65,29.2 65,27 Z"/>
+
+</vector>
